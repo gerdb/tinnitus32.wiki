@@ -1,1 +1,3 @@
-Welcome to the tinnitus32 wiki!
+# Project pages
+
+[Linear Power supply](https://github.com/gerdb/tinnitus32/wiki/Power-supply)
